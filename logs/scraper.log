@@ -1,0 +1,133 @@
+2026-05-31 09:42:49 | INFO     | __main__ | ============================================================
+2026-05-31 09:42:49 | INFO     | __main__ |   Student Opportunities Aggregator  
+2026-05-31 09:42:49 | INFO     | __main__ | ============================================================
+2026-05-31 09:42:49 | INFO     | __main__ | Starting scraping pipeline …
+2026-05-31 09:42:49 | INFO     | scrapers.base_scraper | Scraping Wuzzuf …
+2026-05-31 09:42:49 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): wuzzuf.net:443
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=intern&a=hpb HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://wuzzuf.net/search/jobs/?q=intern&a=hpb: 403 Client Error: Forbidden for url: https://wuzzuf.net/search/jobs/?q=intern&a=hpb
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=internship&a=hpb HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://wuzzuf.net/search/jobs/?q=internship&a=hpb: 403 Client Error: Forbidden for url: https://wuzzuf.net/search/jobs/?q=internship&a=hpb
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=graduate+trainee&a=hpb HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://wuzzuf.net/search/jobs/?q=graduate+trainee&a=hpb: 403 Client Error: Forbidden for url: https://wuzzuf.net/search/jobs/?q=graduate+trainee&a=hpb
+2026-05-31 09:42:50 | INFO     | scrapers.base_scraper |   5 raw records from Wuzzuf
+2026-05-31 09:42:50 | INFO     | __main__ | ✓ Wuzzuf                 → 5 opportunities collected
+2026-05-31 09:42:50 | INFO     | scrapers.base_scraper | Scraping For9a …
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): www.for9a.com:443
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=scholarship HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=scholarship: 403 Client Error: Forbidden for url: https://www.for9a.com/en/opportunities?type=scholarship
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=internship HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=internship: 403 Client Error: Forbidden for url: https://www.for9a.com/en/opportunities?type=internship
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=competition HTTP/1.1" 403 21
+2026-05-31 09:42:50 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=competition: 403 Client Error: Forbidden for url: https://www.for9a.com/en/opportunities?type=competition
+2026-05-31 09:42:50 | INFO     | scrapers.base_scraper |   6 raw records from For9a
+2026-05-31 09:42:50 | INFO     | __main__ | ✓ For9a                  → 6 opportunities collected
+2026-05-31 09:42:50 | INFO     | scrapers.base_scraper | Scraping Devpost …
+2026-05-31 09:42:50 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): devpost.com:443
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | https://devpost.com:443 "GET /api/hackathons?status%5B%5D=open&status%5B%5D=upcoming&per_page=30 HTTP/1.1" 403 21
+2026-05-31 09:42:51 | WARNING  | scrapers.base_scraper | Failed to fetch JSON from https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&per_page=30: 403 Client Error: Forbidden for url: https://devpost.com/api/hackathons?status%5B%5D=open&status%5B%5D=upcoming&per_page=30
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | https://devpost.com:443 "GET /hackathons?status%5B%5D=open&status%5B%5D=upcoming HTTP/1.1" 403 21
+2026-05-31 09:42:51 | WARNING  | scrapers.base_scraper | Failed to fetch https://devpost.com/hackathons?status[]=open&status[]=upcoming: 403 Client Error: Forbidden for url: https://devpost.com/hackathons?status%5B%5D=open&status%5B%5D=upcoming
+2026-05-31 09:42:51 | INFO     | scrapers.base_scraper |   6 raw records from Devpost
+2026-05-31 09:42:51 | INFO     | __main__ | ✓ Devpost                → 6 opportunities collected
+2026-05-31 09:42:51 | INFO     | scrapers.base_scraper | Scraping IEEE …
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): students.ieee.org:443
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | https://students.ieee.org:443 "GET /opportunities/ HTTP/1.1" 403 21
+2026-05-31 09:42:51 | WARNING  | scrapers.base_scraper | Failed to fetch https://students.ieee.org/opportunities/: 403 Client Error: Forbidden for url: https://students.ieee.org/opportunities/
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): www.ieee.org:443
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | https://www.ieee.org:443 "GET /membership/students/competitions/index.html HTTP/1.1" 403 21
+2026-05-31 09:42:51 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.ieee.org/membership/students/competitions/index.html: 403 Client Error: Forbidden for url: https://www.ieee.org/membership/students/competitions/index.html
+2026-05-31 09:42:51 | INFO     | scrapers.base_scraper |   6 raw records from IEEE
+2026-05-31 09:42:51 | INFO     | __main__ | ✓ IEEE                   → 6 opportunities collected
+2026-05-31 09:42:51 | INFO     | scrapers.base_scraper | Scraping Google …
+2026-05-31 09:42:51 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): buildyourfuture.withgoogle.com:443
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | https://buildyourfuture.withgoogle.com:443 "GET /programs HTTP/1.1" 403 21
+2026-05-31 09:42:52 | WARNING  | scrapers.base_scraper | Failed to fetch https://buildyourfuture.withgoogle.com/programs: 403 Client Error: Forbidden for url: https://buildyourfuture.withgoogle.com/programs
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): careers.google.com:443
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | https://careers.google.com:443 "GET /students/ HTTP/1.1" 403 21
+2026-05-31 09:42:52 | WARNING  | scrapers.base_scraper | Failed to fetch https://careers.google.com/students/: 403 Client Error: Forbidden for url: https://careers.google.com/students/
+2026-05-31 09:42:52 | INFO     | scrapers.base_scraper |   6 raw records from Google
+2026-05-31 09:42:52 | INFO     | __main__ | ✓ Google                 → 6 opportunities collected
+2026-05-31 09:42:52 | INFO     | scrapers.base_scraper | Scraping Microsoft …
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): learn.microsoft.com:443
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | https://learn.microsoft.com:443 "GET /en-us/training/student-hub/ HTTP/1.1" 403 21
+2026-05-31 09:42:52 | WARNING  | scrapers.base_scraper | Failed to fetch https://learn.microsoft.com/en-us/training/student-hub/: 403 Client Error: Forbidden for url: https://learn.microsoft.com/en-us/training/student-hub/
+2026-05-31 09:42:52 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): careers.microsoft.com:443
+2026-05-31 09:42:53 | DEBUG    | urllib3.connectionpool | https://careers.microsoft.com:443 "GET /students/us/en/ HTTP/1.1" 403 21
+2026-05-31 09:42:53 | WARNING  | scrapers.base_scraper | Failed to fetch https://careers.microsoft.com/students/us/en/: 403 Client Error: Forbidden for url: https://careers.microsoft.com/students/us/en/
+2026-05-31 09:42:53 | INFO     | scrapers.base_scraper |   7 raw records from Microsoft
+2026-05-31 09:42:53 | INFO     | __main__ | ✓ Microsoft              → 7 opportunities collected
+2026-05-31 09:42:53 | INFO     | __main__ | ────────────────────────────────────────────────────────────
+2026-05-31 09:42:53 | INFO     | __main__ | Total raw records across all sources: 36
+2026-05-31 09:42:53 | INFO     | __main__ | Cleaning and deduplicating records …
+2026-05-31 09:42:53 | INFO     | __main__ | Duplicates removed: 0
+2026-05-31 09:42:53 | INFO     | __main__ | Final clean records: 36
+2026-05-31 09:42:53 | INFO     | __main__ | Exporting to Excel: output/opportunities.xlsx …
+2026-05-31 09:42:53 | INFO     | utils.exporter | Excel file saved to output/opportunities.xlsx
+2026-05-31 09:42:53 | INFO     | __main__ | ============================================================
+2026-05-31 09:42:53 | INFO     | __main__ | ✅ Pipeline complete in 3.5 seconds.
+2026-05-31 09:42:53 | INFO     | __main__ |    Excel file: /home/claude/Student_Opportunities_Aggregator/output/opportunities.xlsx
+2026-05-31 09:42:53 | INFO     | __main__ |    Opportunities exported: 36
+2026-05-31 09:42:53 | INFO     | __main__ | ============================================================
+2026-05-31 18:23:09 | INFO     | __main__ | ============================================================
+2026-05-31 18:23:09 | INFO     | __main__ |   Student Opportunities Aggregator  
+2026-05-31 18:23:09 | INFO     | __main__ | ============================================================
+2026-05-31 18:23:09 | INFO     | __main__ | Starting scraping pipeline …
+2026-05-31 18:23:09 | INFO     | scrapers.base_scraper | Scraping Wuzzuf …
+2026-05-31 18:23:09 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): wuzzuf.net:443
+2026-05-31 18:23:11 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=intern&a=hpb HTTP/1.1" 200 None
+2026-05-31 18:23:12 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=internship&a=hpb HTTP/1.1" 200 None
+2026-05-31 18:23:13 | DEBUG    | urllib3.connectionpool | https://wuzzuf.net:443 "GET /search/jobs/?q=graduate+trainee&a=hpb HTTP/1.1" 200 None
+2026-05-31 18:23:13 | INFO     | scrapers.base_scraper |   5 raw records from Wuzzuf
+2026-05-31 18:23:13 | INFO     | __main__ | ✓ Wuzzuf                 → 5 opportunities collected
+2026-05-31 18:23:13 | INFO     | scrapers.base_scraper | Scraping For9a …
+2026-05-31 18:23:13 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): www.for9a.com:443
+2026-05-31 18:23:14 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=scholarship HTTP/1.1" 404 None
+2026-05-31 18:23:14 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=scholarship: 404 Client Error: Not Found for url: https://www.for9a.com/en/opportunities?type=scholarship
+2026-05-31 18:23:14 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=internship HTTP/1.1" 404 None
+2026-05-31 18:23:14 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=internship: 404 Client Error: Not Found for url: https://www.for9a.com/en/opportunities?type=internship
+2026-05-31 18:23:14 | DEBUG    | urllib3.connectionpool | https://www.for9a.com:443 "GET /en/opportunities?type=competition HTTP/1.1" 404 None
+2026-05-31 18:23:14 | WARNING  | scrapers.base_scraper | Failed to fetch https://www.for9a.com/en/opportunities?type=competition: 404 Client Error: Not Found for url: https://www.for9a.com/en/opportunities?type=competition
+2026-05-31 18:23:14 | INFO     | scrapers.base_scraper |   6 raw records from For9a
+2026-05-31 18:23:14 | INFO     | __main__ | ✓ For9a                  → 6 opportunities collected
+2026-05-31 18:23:14 | INFO     | scrapers.base_scraper | Scraping Devpost …
+2026-05-31 18:23:14 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): devpost.com:443
+2026-05-31 18:23:16 | DEBUG    | urllib3.connectionpool | https://devpost.com:443 "GET /api/hackathons?status%5B%5D=open&status%5B%5D=upcoming&per_page=30 HTTP/1.1" 200 None
+2026-05-31 18:23:16 | INFO     | scrapers.base_scraper |   30 raw records from Devpost
+2026-05-31 18:23:16 | INFO     | __main__ | ✓ Devpost                → 30 opportunities collected
+2026-05-31 18:23:16 | INFO     | scrapers.base_scraper | Scraping IEEE …
+2026-05-31 18:23:16 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): students.ieee.org:443
+2026-05-31 18:23:17 | DEBUG    | urllib3.connectionpool | https://students.ieee.org:443 "GET /opportunities/ HTTP/1.1" 404 None
+2026-05-31 18:23:18 | WARNING  | scrapers.base_scraper | Failed to fetch https://students.ieee.org/opportunities/: 404 Client Error: Not Found for url: https://students.ieee.org/opportunities/
+2026-05-31 18:23:18 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): www.ieee.org:443
+2026-05-31 18:23:18 | DEBUG    | urllib3.connectionpool | https://www.ieee.org:443 "GET /membership/students/competitions/index.html HTTP/1.1" 200 None
+2026-05-31 18:23:18 | INFO     | scrapers.base_scraper |   6 raw records from IEEE
+2026-05-31 18:23:18 | INFO     | __main__ | ✓ IEEE                   → 6 opportunities collected
+2026-05-31 18:23:18 | INFO     | scrapers.base_scraper | Scraping Google …
+2026-05-31 18:23:18 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): buildyourfuture.withgoogle.com:443
+2026-05-31 18:23:19 | DEBUG    | urllib3.connectionpool | https://buildyourfuture.withgoogle.com:443 "GET /programs HTTP/1.1" 200 7021
+2026-05-31 18:23:19 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): careers.google.com:443
+2026-05-31 18:23:20 | DEBUG    | urllib3.connectionpool | https://careers.google.com:443 "GET /students/ HTTP/1.1" 301 0
+2026-05-31 18:23:20 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): www.google.com:443
+2026-05-31 18:23:21 | DEBUG    | urllib3.connectionpool | https://www.google.com:443 "GET /about/careers/applications/students/ HTTP/1.1" 200 None
+2026-05-31 18:23:22 | INFO     | scrapers.base_scraper |   6 raw records from Google
+2026-05-31 18:23:22 | INFO     | __main__ | ✓ Google                 → 6 opportunities collected
+2026-05-31 18:23:22 | INFO     | scrapers.base_scraper | Scraping Microsoft …
+2026-05-31 18:23:22 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): learn.microsoft.com:443
+2026-05-31 18:23:23 | DEBUG    | urllib3.connectionpool | https://learn.microsoft.com:443 "GET /en-us/training/student-hub/ HTTP/1.1" 200 35523
+2026-05-31 18:23:23 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): careers.microsoft.com:443
+2026-05-31 18:23:31 | WARNING  | scrapers.base_scraper | Failed to fetch https://careers.microsoft.com/students/us/en/: HTTPSConnectionPool(host='careers.microsoft.com', port=443): Max retries exceeded with url: /students/us/en/ (Caused by NameResolutionError("HTTPSConnection(host='careers.microsoft.com', port=443): Failed to resolve 'careers.microsoft.com' ([Errno 11002] getaddrinfo failed)"))
+2026-05-31 18:23:31 | INFO     | scrapers.base_scraper |   16 raw records from Microsoft
+2026-05-31 18:23:31 | INFO     | __main__ | ✓ Microsoft              → 16 opportunities collected
+2026-05-31 18:23:31 | INFO     | __main__ | ────────────────────────────────────────────────────────────
+2026-05-31 18:23:31 | INFO     | __main__ | Total raw records across all sources: 69
+2026-05-31 18:23:31 | INFO     | __main__ | Cleaning and deduplicating records …
+2026-05-31 18:23:31 | INFO     | __main__ | Duplicates removed: 0
+2026-05-31 18:23:31 | INFO     | __main__ | Final clean records: 69
+2026-05-31 18:23:31 | INFO     | __main__ | Exporting to Excel: output\opportunities.xlsx …
+2026-05-31 18:23:31 | INFO     | utils.exporter | Excel file saved to output\opportunities.xlsx
+2026-05-31 18:23:31 | INFO     | __main__ | ============================================================
+2026-05-31 18:23:31 | INFO     | __main__ | ✅ Pipeline complete in 21.7 seconds.
+2026-05-31 18:23:31 | INFO     | __main__ |    Excel file: D:\python projects\Student_Opportunities_Aggregator\output\opportunities.xlsx
+2026-05-31 18:23:31 | INFO     | __main__ |    Opportunities exported: 69
+2026-05-31 18:23:31 | INFO     | __main__ | ============================================================
